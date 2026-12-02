@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuva Bekçileri Gizlilik Politikası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sakin, açık, güven veren; bir çocuk oyununun ebeveyne yazılmış mektubu
+   IDEA: yuvanın yanında duran, katlanmış bir bilgi kartı
+   PICTURE: üstte karlı tepede yumurtalı yuva çizimi
+   COLOUR and TYPE: kar beyazı zemin, gece mavisi metin, ateş turuncusu vurgu; Baloo 2 başlık, Nunito metin
+   LAYOUT: tek sütun belge, üstte dil seçimi ve bölüm bağlantıları, veriler tablo halinde */
+:root{color-scheme:light dark;--bg:light-dark(#f4f8fc,#0f1a2a);--card:light-dark(#ffffff,#16243a);--ink:light-dark(#1d3150,#e6eef8);--soft:light-dark(#566c88,#a9bbd2);--line:light-dark(#d9e4f0,#2a3d58);--acc:light-dark(#e0611c,#ff9a55);--sky:light-dark(#cfe5fa,#1b3352)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+header.band{background:var(--sky);padding-bottom:0}
+.wrap{max-width:760px;margin:0 auto}
+.top{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+h1{font:700 clamp(32px,6vw,46px)/1.05 'Baloo 2',Nunito,sans-serif;margin:0;text-wrap:balance}
+.meta{color:var(--soft);margin:6px 0 0}
+.lang{display:flex;gap:6px}
+.lang button{font:700 15px Nunito,sans-serif;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.lang button:focus-visible,.toc a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.pic{display:block;width:100%;height:auto;margin-top:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,32px);margin-top:-8px;position:relative}
+.sum{font-size:17px;border-left:0;margin:0 0 8px}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:6px 0 14px;margin-bottom:6px;border-bottom:1px solid var(--line)}
+.toc a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:8px 12px;border-radius:16px;background:var(--bg)}
+h2{font:700 24px/1.15 'Baloo 2',Nunito,sans-serif;margin:26px 0 6px}
+p{margin:0 0 10px}
+table{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:700}
+a{color:var(--acc)}
+.mail{font-weight:700;overflow-wrap:anywhere}
+footer{color:var(--soft);font-size:14px;text-align:center}
+[hidden]{display:none!important}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft);font-weight:700}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div class="top">
+    <div><h1 id="title">Gizlilik Politikası</h1><p class="meta" id="meta">Yuva Bekçileri · ENDO Games · Yürürlük: 2 Aralık 2026</p></div>
+    <div class="lang" role="group" aria-label="Dil / Language"><button id="bTr" aria-pressed="true">Türkçe</button><button id="bEn" aria-pressed="false">English</button></div>
+  </div>
+  <svg class="pic" viewBox="0 0 760 170" role="img" aria-label="Karlı tepede yumurtalı ejderha yuvası">
+    <defs><linearGradient id="hill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbeaf7"/></linearGradient>
+      <radialGradient id="egg" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#fff6e8"/><stop offset="1" stop-color="#f2b880"/></radialGradient></defs>
+    <path d="M0 170 L0 120 Q190 60 380 92 Q560 120 760 70 L760 170Z" fill="url(#hill)"/>
+    <path d="M0 170 L0 140 Q240 110 420 130 Q600 150 760 120 L760 170Z" fill="#c9def2" opacity=".6"/>
+    <ellipse cx="380" cy="118" rx="96" ry="14" fill="#9fb9d4" opacity=".45"/>
+    <path d="M292 104 Q380 150 468 104 Q462 126 380 132 Q298 126 292 104Z" fill="#8a5a33"/>
+    <path d="M300 104 Q380 136 460 104" fill="none" stroke="#b07a48" stroke-width="7" stroke-linecap="round"/>
+    <g><ellipse cx="348" cy="92" rx="22" ry="28" fill="url(#egg)"/><ellipse cx="384" cy="86" rx="24" ry="31" fill="url(#egg)"/><ellipse cx="420" cy="93" rx="21" ry="27" fill="url(#egg)"/>
+      <path d="M372 80 q6 -6 12 0 q6 6 12 0" fill="none" stroke="#e0611c" stroke-width="3" stroke-linecap="round"/></g>
+    <g fill="#ffffff"><circle cx="120" cy="40" r="3"/><circle cx="210" cy="22" r="2"/><circle cx="560" cy="30" r="3"/><circle cx="650" cy="18" r="2"/><circle cx="700" cy="44" r="2.5"/><circle cx="60" cy="70" r="2"/></g>
+  </svg>
+</div></header>
+
+<main class="band" style="padding-top:0"><div class="wrap"><article class="card">
+<div lang="tr" id="tr">
+  <p class="sum"><b>Kısaca:</b> Hesap açtırmıyoruz, adını ya da e-postanı istemiyoruz. İlerlemen cihazında durur; bulut kaydı ve liderlik için Google Play Games, Game Center veya Claude hesabın kullanılır. Reklamları Google AdMob gösterir; 16 yaş ve altına yalnızca çocuklara uygun, kişiselleştirilmemiş reklam çıkar.</p>
+  <nav class="toc" aria-label="Bölümler"><a href="#veriler">Veriler</a><a href="#yas">Yaş ekranı</a><a href="#reklam">Reklamlar</a><a href="#satin">Satın alma</a><a href="#cocuk">Çocuklar</a><a href="#haklar">Hakların</a><a href="#iletisim">İletişim</a></nav>
+  <h2 id="veriler">Hangi veriler, nerede?</h2>
+  <table class="stack"><thead><tr><th>Veri</th><th>Nerede durur</th><th>Neden</th></tr></thead><tbody>
+    <tr><td>Oyun ilerlemesi ve ayarlar</td><td>Cihazında</td><td>Oyunun kaldığın yerden devam etmesi</td></tr>
+    <tr><td>Bulut kaydı (ilerleme)</td><td>Google Play Games (Android), Game Center/iCloud (iOS), Claude hesabı (claude.ai)</td><td>Cihaz değişince ilerlemenin geri gelmesi</td></tr>
+    <tr><td>Skorlar ve platformdaki oyuncu adın</td><td>Aynı platformların liderlik tabloları</td><td>Liderlik tablosu</td></tr>
+    <tr><td>Yaş grubu (16 altı / üstü)</td><td>Cihazında</td><td>Reklamları yaşına uygun ayarlamak</td></tr>
+    <tr><td>Reklam verileri</td><td>Google AdMob</td><td>Reklam göstermek (aşağıya bak)</td></tr>
+  </tbody></table>
+  <p>Konumun, kişilerin, fotoğrafların, kameran ve mikrofonun kullanılmaz. Oyun içi analiz aracı kullanmıyoruz. Bulut ve liderlik verilerini Google, Apple veya Anthropic kendi gizlilik politikalarına göre saklar.</p>
+  <h2 id="yas">Yaş ekranı</h2>
+  <p>Mobil uygulamada ilk açılışta doğum yılını sorarız. Doğum yılını saklamayız; yalnızca "16 yaş ve altı" ya da "üstü" bilgisini cihazında tutarız.</p>
+  <h2 id="reklam">Reklamlar</h2>
+  <p>Reklamları Google AdMob gösterir. 16 yaş ve altındaki oyuncular için her reklam isteği "çocuğa yönelik" işaretlenir: yalnızca çocuklara uygun (G) ve kişiselleştirilmemiş reklam gösterilir, reklam kimliği gönderilmez, izin ya da izleme penceresi açılmaz. Daha büyük oyunculardan Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de Google'ın izin formuyla, iOS'ta Apple'ın izleme izniyle onay istenir. Onay vermezsen kişiselleştirilmemiş reklam görürsün. Tercihini oyunda Ayarlar › Gizlilik ayarları'ndan değiştirebilirsin. Ödüllü videolar her zaman isteğe bağlıdır. Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+  <h2 id="satin">Satın alma</h2>
+  <p>"Reklamları kaldır" satın alması Google Play veya App Store üzerinden yapılır. Ödeme bilgilerini biz görmeyiz.</p>
+  <h2 id="kodlar">Arkadaş kodları ve kayıt kodları</h2>
+  <p>Bu kodlar yalnızca bölüm, skor ve oyun ilerlemesi içerir ve yalnızca sen paylaşırsan başkasına gider.</p>
+  <h2 id="cocuk">Çocuklar</h2>
+  <p>Yuva Bekçileri her yaştan oyuncuya uygundur. Çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize veri gönderdiğini düşünüyorsan bize yaz, sileriz.</p>
+  <h2 id="haklar">Hakların (KVKK, GDPR)</h2>
+  <p>Cihazdaki verileri uygulamayı silerek ya da uygulama verilerini temizleyerek silebilirsin. Bulut kaydını Google Play Games veya Game Center ayarlarından silebilirsin. Verilerine erişme, düzeltme, silme ve itiraz hakların için bize yazabilirsin; 30 gün içinde yanıt veririz.</p>
+  <h2 id="iletisim">İletişim</h2>
+  <p>ENDO Games · <span class="mail">endogames.destek@gmail.com</span></p>
+  <p>Bu politikayı güncellersek bu sayfadaki yürürlük tarihini değiştiririz.</p>
+</div>
+<div lang="en" id="en" hidden>
+  <p class="sum"><b>In short:</b> No account, no name or email. Your progress stays on your device; cloud save and leaderboards use Google Play Games, Game Center or your Claude account. Ads are served by Google AdMob; players aged 16 and under only get child-safe, non-personalized ads.</p>
+  <nav class="toc" aria-label="Sections"><a href="#data">Data</a><a href="#age">Age screen</a><a href="#ads">Ads</a><a href="#buy">Purchases</a><a href="#kids">Children</a><a href="#rights">Your rights</a><a href="#contact">Contact</a></nav>
+  <h2 id="data">What data, and where?</h2>
+  <table class="stack"><thead><tr><th>Data</th><th>Where it is kept</th><th>Why</th></tr></thead><tbody>
+    <tr><td>Game progress and settings</td><td>On your device</td><td>To continue where you left off</td></tr>
+    <tr><td>Cloud save (progress)</td><td>Google Play Games (Android), Game Center/iCloud (iOS), Claude account (claude.ai)</td><td>To restore progress on a new device</td></tr>
+    <tr><td>Scores and your platform player name</td><td>The same platforms' leaderboards</td><td>Leaderboards</td></tr>
+    <tr><td>Age group (16 and under / over)</td><td>On your device</td><td>To make ads age-appropriate</td></tr>
+    <tr><td>Advertising data</td><td>Google AdMob</td><td>To show ads (see below)</td></tr>
+  </tbody></table>
+  <p>We do not use your location, contacts, photos, camera or microphone, and we use no in-game analytics. Google, Apple or Anthropic keep cloud and leaderboard data under their own privacy policies.</p>
+  <h2 id="age">Age screen</h2>
+  <p>On first launch of the mobile app we ask for your year of birth. We do not store it; we only keep "16 and under" or "over" on your device.</p>
+  <h2 id="ads">Ads</h2>
+  <p>Ads are served by Google AdMob. For players aged 16 and under every ad request is tagged as child-directed: only child-safe (G), non-personalized ads, no advertising ID, and no consent or tracking prompts. Older players are asked for consent through Google's consent form in the EEA, UK and Switzerland and through Apple's tracking prompt on iOS; if you decline you see non-personalized ads. Change your choice in Settings › Privacy settings. Rewarded videos are always optional. How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+  <h2 id="buy">Purchases</h2>
+  <p>The "Remove ads" purchase is processed by Google Play or the App Store. We never see your payment details.</p>
+  <h2 id="codes">Friend codes and save codes</h2>
+  <p>These codes only contain level, score and progress data, and only reach others if you share them.</p>
+  <h2 id="kids">Children</h2>
+  <p>Nest Keepers is suitable for all ages. We do not knowingly collect personal data from children. If you believe a child sent us data, write to us and we will delete it.</p>
+  <h2 id="rights">Your rights (GDPR, KVKK)</h2>
+  <p>Delete on-device data by uninstalling the app or clearing its data. Delete your cloud save in Google Play Games or Game Center settings. To access, correct, delete or object to processing of your data, write to us; we reply within 30 days.</p>
+  <h2 id="contact">Contact</h2>
+  <p>ENDO Games · <span class="mail">endogames.destek@gmail.com</span></p>
+  <p>If we update this policy, we will change the effective date on this page.</p>
+</div>
+</article></div></main>
+<footer class="band">© 2026 ENDO Games</footer>
+<script>
+{
+  const T={tr:['Gizlilik Politikası','Yuva Bekçileri · ENDO Games · Yürürlük: 2 Aralık 2026','tr'],en:['Privacy Policy','Nest Keepers · ENDO Games · Effective: December 2, 2026','en']};
+  const set=l=>{document.getElementById('tr').hidden=l!=='tr';document.getElementById('en').hidden=l!=='en';
+    document.getElementById('title').textContent=T[l][0];document.getElementById('meta').textContent=T[l][1];document.documentElement.lang=l;
+    document.getElementById('bTr').setAttribute('aria-pressed',l==='tr');document.getElementById('bEn').setAttribute('aria-pressed',l==='en');
+    document.title=l==='tr'?'Yuva Bekçileri Gizlilik Politikası':'Nest Keepers Privacy Policy';};
+  document.getElementById('bTr').onclick=()=>{set('tr');if(location.hash!=='#tr')location.hash='tr';};
+  document.getElementById('bEn').onclick=()=>{set('en');if(location.hash!=='#en')location.hash='en';};
+  const enIds=['en','data','age','ads','buy','codes','kids','rights','contact'];
+  const pick=()=>{const h=location.hash.slice(1);if(h==='en'||enIds.includes(h))set('en');else if(h)set('tr');else set((navigator.language||'tr').toLowerCase().startsWith('tr')?'tr':'en');};
+  window.addEventListener('hashchange',pick);pick();
+}
+</script>
+</body>
+</html>
